@@ -14,6 +14,7 @@ import logoAxios from "../../../../public/axios.svg";
 import logoElementor from '../../../../public/elementor svg.svg'
 import logoAws from '../../../../public/icons8-aws.svg'
 import logoJWT from '../../../../public/icons8-jwt-50.svg'
+import logoN8n from '../../../../public/n8n-color.svg'
 
 
 const skills = [
@@ -76,6 +77,11 @@ const skills = [
     id: 12,
     name: "AWS",
     image: logoAws.src,
+  },
+  {
+    id: 13,
+    name: "n8n",
+    image: logoN8n.src,
   },
 
 ];

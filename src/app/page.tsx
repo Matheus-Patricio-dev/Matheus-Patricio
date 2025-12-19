@@ -5,12 +5,12 @@ export default function Home() {
     <div className="flex items-center justify-between w-full flex-col pb-8 px-8">
       <div className="w-full max-w-3xl">
         <div>
-          <p className="text-gray-500">
-            Hello, my name is Matheus Patricio and I am a Software Developer with strong experience as a Fullstack Developer.
-            My aim is to deliver impactful solutions through technology — from designing robust database architectures to crafting seamless end-user experiences.
-            I am specialized in ReactJS, NodeJS, Express and NextJS, with that I bring solid knowledge of PHP (including Laravel), Docker and cloud computing, having an AWS Cloud Practitioner certification. 
-            With this skill set, I am capable of building high-quality, scalable applications that will contribute to your company&apos;s success.
-          </p>
+        <p className="text-gray-500">
+          Hello, my name is Matheus Patricio. I am a Software Engineer, Fullstack Developer, and Founder of Hundred.
+          I focus on delivering impactful solutions through technology — from designing robust database architectures to crafting seamless end-user experiences.
+          I specialize in ReactJS, NodeJS, Express, and NextJS, with solid experience in PHP (including Laravel), Docker, and cloud computing, and I hold an AWS Cloud Practitioner certification.
+          Through this skill set, I build scalable, high-quality applications aligned with business and product goals.
+        </p>
 
         </div>
 
